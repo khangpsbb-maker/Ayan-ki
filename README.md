@@ -1,2 +1,0 @@
-# Ayan-ki
-Ff
